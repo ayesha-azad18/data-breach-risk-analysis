@@ -1,0 +1,4 @@
+.DS_Store
+~$*
+# Raw HHS files list company names. The README explains how to download them.
+data/raw/
